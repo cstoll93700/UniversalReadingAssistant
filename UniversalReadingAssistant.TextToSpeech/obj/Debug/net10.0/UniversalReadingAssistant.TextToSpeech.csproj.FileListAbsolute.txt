@@ -1,0 +1,15 @@
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\bin\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.deps.json
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\bin\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\bin\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\bin\Debug\net10.0\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\bin\Debug\net10.0\UniversalReadingAssistant.Core.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.csproj.AssemblyReference.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.AssemblyInfoInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.AssemblyInfo.cs
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.csproj.CoreCompileInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\Universa.702CC46D.Up2Date
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\refint\UniversalReadingAssistant.TextToSpeech.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\UniversalReadingAssistant.TextToSpeech.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.TextToSpeech\obj\Debug\net10.0\ref\UniversalReadingAssistant.TextToSpeech.dll

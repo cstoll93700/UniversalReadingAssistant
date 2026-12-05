@@ -1,0 +1,15 @@
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\bin\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.deps.json
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\bin\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\bin\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\bin\Debug\net10.0\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\bin\Debug\net10.0\UniversalReadingAssistant.Core.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.csproj.AssemblyReference.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.AssemblyInfoInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.AssemblyInfo.cs
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.csproj.CoreCompileInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\Universa.AE64109A.Up2Date
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\refint\UniversalReadingAssistant.DocumentReaders.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\UniversalReadingAssistant.DocumentReaders.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.DocumentReaders\obj\Debug\net10.0\ref\UniversalReadingAssistant.DocumentReaders.dll

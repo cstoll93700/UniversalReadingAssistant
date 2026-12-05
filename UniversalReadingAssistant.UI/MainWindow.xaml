@@ -1,0 +1,102 @@
+﻿<Window x:Class="UniversalReadingAssistant.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Universal Reading Assistant"
+        Height="700"
+        Width="1000">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top Toolbar -->
+        <Button x:Name="OpenPdfButton"
+                Grid.Row="0"
+                Content="Open PDF"
+                Width="120"
+                Height="35"
+                HorizontalAlignment="Left"/>
+
+        <!-- Reading Area -->
+        <TextBox x:Name="ContentBox"
+                 Grid.Row="1"
+                 Margin="20"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 HorizontalScrollBarVisibility="Disabled"
+                 FontSize="18"
+                 FontFamily="Segoe UI"
+                 Padding="20"
+                 Background="#FFFDF8"
+                 BorderBrush="#D0D0D0"/>
+
+        <!-- Voice Selection -->
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    Margin="20,0,20,10">
+
+            <TextBlock Text="Voice:"
+                       VerticalAlignment="Center"
+                       Margin="0,0,10,0"/>
+
+            <ComboBox x:Name="VoiceComboBox"
+                      Width="300"/>
+        </StackPanel>
+
+        <!-- Speed Control -->
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    Margin="20,0,20,10">
+
+            <TextBlock Text="Speed:"
+                       VerticalAlignment="Center"
+                       Margin="0,0,10,0"/>
+
+            <Slider x:Name="SpeedSlider"
+                    Width="200"
+                    Minimum="-5"
+                    Maximum="5"
+                    Value="0"
+                    TickFrequency="1"
+                    IsSnapToTickEnabled="True"/>
+
+            <TextBlock x:Name="SpeedText"
+                       Text="0"
+                       Margin="10,0,0,0"
+                       VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <!-- Playback Controls -->
+        <StackPanel Grid.Row="4"
+                    Orientation="Horizontal"
+                    Margin="20,0,20,20">
+
+            <Button x:Name="ReadButton"
+                    Content="Read"
+                    Width="100"
+                    Margin="0,0,10,0"/>
+
+            <Button x:Name="PauseButton"
+                    Content="Pause"
+                    Width="100"
+                    Margin="0,0,10,0"/>
+
+            <Button x:Name="ResumeButton"
+                    Content="Resume"
+                    Width="100"
+                    Margin="0,0,10,0"/>
+
+            <Button x:Name="StopButton"
+                    Content="Stop"
+                    Width="100"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="UniversalReadingAssistant.Core/UniversalReadingAssistant.Core.csproj" />
+  <Project Path="UniversalReadingAssistant.DocumentReaders/UniversalReadingAssistant.DocumentReaders.csproj" />
+  <Project Path="UniversalReadingAssistant.TextToSpeech/UniversalReadingAssistant.TextToSpeech.csproj" />
+  <Project Path="UniversalReadingAssistant.UI/UniversalReadingAssistant.UI.csproj" />
+</Solution>

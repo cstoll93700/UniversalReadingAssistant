@@ -1,0 +1,11 @@
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\bin\Debug\net10.0\UniversalReadingAssistant.Core.deps.json
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\bin\Debug\net10.0\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\bin\Debug\net10.0\UniversalReadingAssistant.Core.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.AssemblyInfoInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.AssemblyInfo.cs
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.csproj.CoreCompileInputs.cache
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\refint\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.pdb
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\ref\UniversalReadingAssistant.Core.dll

@@ -1,0 +1,63 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UniversalReadingAssistant.TextToSpeech/1.0.0": {
+        "dependencies": {
+          "System.Speech": "11.0.0",
+          "UniversalReadingAssistant.Core": "1.0.0"
+        },
+        "runtime": {
+          "UniversalReadingAssistant.TextToSpeech.dll": {}
+        }
+      },
+      "System.Speech/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.Speech.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Speech.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018"
+          }
+        }
+      },
+      "UniversalReadingAssistant.Core/1.0.0": {
+        "runtime": {
+          "UniversalReadingAssistant.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UniversalReadingAssistant.TextToSpeech/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Speech/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IPmCaO5CZwnSemycYZy7SdSoNaffenR5OroaAb9WxwZvW+2a/vw4MP5rnMFgMvLGI8z/QqXGgKDTeIbQw5rcyg==",
+      "path": "system.speech/11.0.0",
+      "hashPath": "system.speech.11.0.0.nupkg.sha512"
+    },
+    "UniversalReadingAssistant.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

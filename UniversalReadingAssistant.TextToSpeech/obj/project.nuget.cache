@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "wxEx5+XO4JY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cstol\\Downloads\\UniversalReadingAssistant\\UniversalReadingAssistant.TextToSpeech\\UniversalReadingAssistant.TextToSpeech.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cstol\\.nuget\\packages\\system.speech\\11.0.0\\system.speech.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
