@@ -2,21 +2,19 @@
 using System.Windows;
 using System.Windows.Controls;
 using UniversalReadingAssistant.Core.Services;
-using UniversalReadingAssistant.DocumentReaders.Pdf;
+using UniversalReadingAssistant.DocumentReaders;
 using UniversalReadingAssistant.TextToSpeech;
 
 namespace UniversalReadingAssistant.UI;
 
 public partial class MainWindow : Window
 {
-    private readonly PdfReader _pdfReader;
     private readonly SpeechService _speechService;
 
     public MainWindow()
     {
         InitializeComponent();
 
-        _pdfReader = new PdfReader();
         _speechService = new SpeechService();
 
         OpenPdfButton.Click += OpenPdfButton_Click;
@@ -44,12 +42,16 @@ public partial class MainWindow : Window
     {
         var dialog = new OpenFileDialog
         {
-            Filter = "PDF Files|*.pdf"
+            Filter = "Supported Files|*.pdf;*.txt|PDF Files|*.pdf|Text Files|*.txt"
         };
 
         if (dialog.ShowDialog() == true)
         {
-            var document = await _pdfReader.ReadAsync(dialog.FileName);
+            var reader =
+                DocumentReaderFactory.Create(dialog.FileName);
+
+            var document =
+                await reader.ReadAsync(dialog.FileName);
 
             ContentBox.Text =
                 TextFormatter.Clean(document.Content);
@@ -99,3 +101,4 @@ public partial class MainWindow : Window
             _speechService.SetVoice(voice);
         }
     }
+}

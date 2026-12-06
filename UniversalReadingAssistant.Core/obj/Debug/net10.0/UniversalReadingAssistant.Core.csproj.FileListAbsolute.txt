@@ -9,3 +9,4 @@ C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Cor
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\refint\UniversalReadingAssistant.Core.dll
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.pdb
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\ref\UniversalReadingAssistant.Core.dll
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.Core\obj\Debug\net10.0\UniversalReadingAssistant.Core.sourcelink.json

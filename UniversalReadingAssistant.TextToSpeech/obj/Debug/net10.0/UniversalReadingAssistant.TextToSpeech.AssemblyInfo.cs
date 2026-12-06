@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UniversalReadingAssistant.TextToSpeech")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ecde5d3c36ef77bb6537399b80c806c8018a1ce5")]
 [assembly: System.Reflection.AssemblyProductAttribute("UniversalReadingAssistant.TextToSpeech")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UniversalReadingAssistant.TextToSpeech")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
