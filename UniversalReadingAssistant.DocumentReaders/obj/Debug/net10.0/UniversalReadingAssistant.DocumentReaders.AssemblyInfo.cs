@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UniversalReadingAssistant.DocumentReaders")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e64b8edf3c3947d1171f0e44b6e8ba651e9ed74d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d317a47e6babd15c1d2c2d3fddbff58dcf2e4e0")]
 [assembly: System.Reflection.AssemblyProductAttribute("UniversalReadingAssistant.DocumentReaders")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UniversalReadingAssistant.DocumentReaders")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

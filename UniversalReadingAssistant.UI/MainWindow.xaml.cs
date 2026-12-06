@@ -42,7 +42,7 @@ public partial class MainWindow : Window
     {
         var dialog = new OpenFileDialog
         {
-            Filter = "Supported Files|*.pdf;*.txt;*.epub|PDF Files|*.pdf|Text Files|*.txt|EPUB Files|*.epub" 
+            Filter = "Supported Files|*.pdf;*.txt;*.epub;*.docx|PDF Files|*.pdf|Text Files|*.txt|EPUB Files|*.epub|DOCX Files|*.docx"
         };
 
         if (dialog.ShowDialog() == true)
