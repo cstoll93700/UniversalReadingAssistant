@@ -90,6 +90,14 @@
           }
         }
       },
+      "VersOne.Epub/3.3.6": {
+        "runtime": {
+          "lib/netstandard2.0/VersOne.Epub.dll": {
+            "assemblyVersion": "3.3.6.0",
+            "fileVersion": "3.3.6.0"
+          }
+        }
+      },
       "UniversalReadingAssistant.Core/1.0.0": {
         "runtime": {
           "UniversalReadingAssistant.Core.dll": {
@@ -101,7 +109,8 @@
       "UniversalReadingAssistant.DocumentReaders/1.0.0": {
         "dependencies": {
           "UglyToad.PdfPig": "1.7.0-custom-5",
-          "UniversalReadingAssistant.Core": "1.0.0"
+          "UniversalReadingAssistant.Core": "1.0.0",
+          "VersOne.Epub": "3.3.6"
         },
         "runtime": {
           "UniversalReadingAssistant.DocumentReaders.dll": {
@@ -171,6 +180,13 @@
       "sha512": "sha512-m/j5RVfL4eF/OwX6ASprzK+yzD3l7xdgQ7zQPgENhjxfuXD+hj6FSeZlmxSTt9ywvWcTCjGKAILl9XTK9iQgCQ==",
       "path": "uglytoad.pdfpig.tokens/1.7.0-custom-5",
       "hashPath": "uglytoad.pdfpig.tokens.1.7.0-custom-5.nupkg.sha512"
+    },
+    "VersOne.Epub/3.3.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X7b7Zvw5lLCRYDdDjqWldkZMZ/+rIvSWHAZjRxdq0fCL8+vv4W/OBiSIL0x8fTv2mlPNWGJcL48BIyIfpw2GBg==",
+      "path": "versone.epub/3.3.6",
+      "hashPath": "versone.epub.3.3.6.nupkg.sha512"
     },
     "UniversalReadingAssistant.Core/1.0.0": {
       "type": "project",

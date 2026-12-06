@@ -33,3 +33,4 @@ C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.UI\
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.UI\bin\Debug\net10.0-windows\System.Speech.dll
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.UI\bin\Debug\net10.0-windows\runtimes\win\lib\net10.0\System.Speech.dll
 C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.UI\obj\Debug\net10.0-windows\UniversalReadingAssistant.UI.sourcelink.json
+C:\Users\cstol\Downloads\UniversalReadingAssistant\UniversalReadingAssistant.UI\bin\Debug\net10.0-windows\VersOne.Epub.dll
